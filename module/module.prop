@@ -1,0 +1,6 @@
+id=w527_sched
+name=W527 智能内核调度 (w527d)
+version=v1.2.2
+versionCode=122
+author=Olsc
+description=[待机省电+按需满速] 为 Watch W527 (Unisoc UWS6152 / 3×A55+1×A75 + PowerVR) 定制的动态内核调度模块：待机压到最低功耗，触摸/负载时瞬时升频，EAS+schedutil 动态上限管理，GPU devfreq 随屏幕状态联动。屏幕熄灭自动进入深度省电，亮屏保持流畅。
